@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="575" height="1440" viewBox="-330 -2620 1150 2880"><defs><pattern id="hatch" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="30" stroke="#999" stroke-width="3"/></pattern><pattern id="hatchs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1"/></pattern><pattern id="waste" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9a3a3" stroke-width="3"/></pattern></defs><rect x="-330" y="-2620" width="1150" height="2880" fill="white"/><rect x="-150.0" y="-2550.0" width="150.0" height="2610.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<text x="-75.0" y="-1200.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="normal" transform="rotate(-90 -75.0 -1200.0)">Задняя стена</text>
+<rect x="-150.0" y="-2550.0" width="800.0" height="90.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<rect x="-150.0" y="0.0" width="800.0" height="60.0" fill="#efe7da" stroke="#999" stroke-width="2" />
+<line x1="-150.0" y1="0.0" x2="650.0" y2="0.0" stroke="#222" stroke-width="4" />
+<rect x="10.0" y="-1960.0" width="340.0" height="1955.0" fill="#f7f3ea" stroke="#aaa" stroke-width="1.5" />
+<rect x="10.0" y="-2450.0" width="340.0" height="474.0" fill="#f7f3ea" stroke="#aaa" stroke-width="1.5" />
+<rect x="10.0" y="-329.0" width="340.0" height="16.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="180.0" y="-343.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#111" font-weight="normal">П7</text>
+<rect x="10.0" y="-860.0" width="340.0" height="16.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="180.0" y="-874.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#111" font-weight="normal">П7</text>
+<rect x="10.0" y="-1976.0" width="340.0" height="16.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="180.0" y="-1990.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#111" font-weight="normal">П4</text>
+<rect x="30.0" y="-1960.0" width="300.0" height="35.0" fill="#999" stroke="#333" stroke-width="2" />
+<text x="180.0" y="-1870.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#111" font-weight="normal">штанга выдвижная 300</text>
+<rect x="60.0" y="-1840.0" width="38.0" height="880.0" fill="#f1ede6" stroke="#aaa" stroke-width="1.5" />
+<rect x="115.0" y="-1840.0" width="38.0" height="880.0" fill="#f1ede6" stroke="#aaa" stroke-width="1.5" />
+<rect x="170.0" y="-1840.0" width="38.0" height="880.0" fill="#f1ede6" stroke="#aaa" stroke-width="1.5" />
+<rect x="225.0" y="-1840.0" width="38.0" height="880.0" fill="#f1ede6" stroke="#aaa" stroke-width="1.5" />
+<rect x="280.0" y="-1840.0" width="38.0" height="880.0" fill="#f1ede6" stroke="#aaa" stroke-width="1.5" />
+<rect x="350.0" y="-2460.0" width="100.0" height="2460.0" fill="#fdeeee" stroke="none" stroke-width="0" />
+<rect x="370.0" y="-2460.0" width="80.0" height="30.0" fill="#d5d9dd" stroke="#555" stroke-width="2" />
+<rect x="375.0" y="-10.0" width="70.0" height="10.0" fill="#d5d9dd" stroke="#555" stroke-width="2" />
+<rect x="388.0" y="-2430.0" width="18.0" height="2415.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<rect x="424.0" y="-2430.0" width="18.0" height="2415.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<text x="470.0" y="-1300.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#444" font-weight="normal" transform="rotate(-90 470.0 -1300.0)">двери Д1–Д4 (2 полосы)</text>
+<line x1="-150.0" y1="0.0" x2="-218.0" y2="0.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-150.0" y1="-313.0" x2="-218.0" y2="-313.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-230.0" y1="0.0" x2="-230.0" y2="-313.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-237.8" y1="7.8" x2="-222.2" y2="-7.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-237.8" y1="-305.2" x2="-222.2" y2="-320.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-239.1" y="-156.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -239.1 -156.5)">313</text>
+<line x1="-150.0" y1="-313.0" x2="-218.0" y2="-313.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-150.0" y1="-329.0" x2="-218.0" y2="-329.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-230.0" y1="-313.0" x2="-230.0" y2="-329.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-237.8" y1="-305.2" x2="-222.2" y2="-320.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-237.8" y1="-321.2" x2="-222.2" y2="-336.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-239.1" y="-321.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -239.1 -321.0)">16</text>
+<line x1="-150.0" y1="-329.0" x2="-218.0" y2="-329.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-150.0" y1="-844.0" x2="-218.0" y2="-844.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-230.0" y1="-329.0" x2="-230.0" y2="-844.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-237.8" y1="-321.2" x2="-222.2" y2="-336.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-237.8" y1="-836.2" x2="-222.2" y2="-851.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-239.1" y="-586.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -239.1 -586.5)">515</text>
+<line x1="-150.0" y1="-844.0" x2="-218.0" y2="-844.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-150.0" y1="-860.0" x2="-218.0" y2="-860.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-230.0" y1="-844.0" x2="-230.0" y2="-860.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-237.8" y1="-836.2" x2="-222.2" y2="-851.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-237.8" y1="-852.2" x2="-222.2" y2="-867.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-239.1" y="-852.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -239.1 -852.0)">16</text>
+<line x1="-150.0" y1="-860.0" x2="-218.0" y2="-860.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-150.0" y1="-1960.0" x2="-218.0" y2="-1960.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-230.0" y1="-860.0" x2="-230.0" y2="-1960.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-237.8" y1="-852.2" x2="-222.2" y2="-867.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-237.8" y1="-1952.2" x2="-222.2" y2="-1967.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-239.1" y="-1410.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -239.1 -1410.0)">1100</text>
+<line x1="-150.0" y1="-1960.0" x2="-218.0" y2="-1960.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-150.0" y1="-1976.0" x2="-218.0" y2="-1976.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-230.0" y1="-1960.0" x2="-230.0" y2="-1976.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-237.8" y1="-1952.2" x2="-222.2" y2="-1967.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-237.8" y1="-1968.2" x2="-222.2" y2="-1983.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-239.1" y="-1968.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -239.1 -1968.0)">16</text>
+<line x1="-150.0" y1="-1976.0" x2="-218.0" y2="-1976.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-150.0" y1="-2450.0" x2="-218.0" y2="-2450.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-230.0" y1="-1976.0" x2="-230.0" y2="-2450.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-237.8" y1="-1968.2" x2="-222.2" y2="-1983.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-237.8" y1="-2442.2" x2="-222.2" y2="-2457.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-239.1" y="-2213.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -239.1 -2213.0)">474</text>
+<line x1="-150.0" y1="-2450.0" x2="-218.0" y2="-2450.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-150.0" y1="-2460.0" x2="-218.0" y2="-2460.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-230.0" y1="-2450.0" x2="-230.0" y2="-2460.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-237.8" y1="-2442.2" x2="-222.2" y2="-2457.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-237.8" y1="-2452.2" x2="-222.2" y2="-2467.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-270.0" y="-313.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" text-anchor="end" fill="#1a4f8a" font-weight="normal">16</text>
+<text x="-270.0" y="-844.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" text-anchor="end" fill="#1a4f8a" font-weight="normal">16</text>
+<text x="-270.0" y="-1960.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" text-anchor="end" fill="#1a4f8a" font-weight="normal">16</text>
+<text x="-270.0" y="-2447.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" text-anchor="end" fill="#1a4f8a" font-weight="normal">10</text>
+<line x1="450.0" y1="-15.0" x2="548.0" y2="-15.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="450.0" y1="-2430.0" x2="548.0" y2="-2430.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="560.0" y1="-15.0" x2="560.0" y2="-2430.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="551.6" y1="-6.6" x2="568.4" y2="-23.4" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="551.6" y1="-2421.6" x2="568.4" y2="-2438.4" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="588.0" y="-1222.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="28" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 588.0 -1222.5)">дверь 2415</text>
+<line x1="560.0" y1="0.0" x2="648.0" y2="0.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="560.0" y1="-2460.0" x2="648.0" y2="-2460.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="660.0" y1="0.0" x2="660.0" y2="-2460.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="651.0" y1="9.0" x2="669.0" y2="-9.0" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="651.0" y1="-2451.0" x2="669.0" y2="-2469.0" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="690.0" y="-1230.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 690.0 -1230.0)">H = 2460</text>
+<line x1="0.0" y1="0.0" x2="0.0" y2="122.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="10.0" y1="0.0" x2="10.0" y2="122.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="110.0" x2="10.0" y2="110.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-10.2" y1="120.2" x2="10.2" y2="99.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-0.2" y1="120.2" x2="20.2" y2="99.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="10.0" y1="0.0" x2="10.0" y2="122.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="350.0" y1="0.0" x2="350.0" y2="122.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="10.0" y1="110.0" x2="350.0" y2="110.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="2.2" y1="117.8" x2="17.8" y2="102.2" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="342.2" y1="117.8" x2="357.8" y2="102.2" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="180.0" y="102.2" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#1a4f8a" font-weight="normal">340</text>
+<line x1="350.0" y1="0.0" x2="350.0" y2="122.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="450.0" y1="0.0" x2="450.0" y2="122.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="350.0" y1="110.0" x2="450.0" y2="110.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="342.2" y1="117.8" x2="357.8" y2="102.2" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="442.2" y1="117.8" x2="457.8" y2="102.2" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="400.0" y="102.2" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="26" text-anchor="middle" fill="#1a4f8a" font-weight="normal">100</text>
+<line x1="0.0" y1="0.0" x2="0.0" y2="192.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="450.0" y1="0.0" x2="450.0" y2="192.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="180.0" x2="450.0" y2="180.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-9.0" y1="189.0" x2="9.0" y2="171.0" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="441.0" y1="189.0" x2="459.0" y2="171.0" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="225.0" y="171.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1a4f8a" font-weight="normal">D = 450</text>
+<text x="5.0" y="60.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="20" text-anchor="middle" fill="#1a4f8a" font-weight="normal">10</text>
+<text x="180.0" y="-600.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#555" font-weight="normal">обувь, сумки</text>
+<text x="180.0" y="-180.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#555" font-weight="normal">обувь</text>
+<text x="180.0" y="-2200.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="24" text-anchor="middle" fill="#555" font-weight="normal">коробки</text></svg>

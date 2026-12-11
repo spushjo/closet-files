@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="1336" viewBox="-420 -2850 3500 3180"><defs><pattern id="hatch" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#888" stroke-width="4"/></pattern><linearGradient id="mirror" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9f1f6"/><stop offset="0.45" stop-color="#c9d9e4"/><stop offset="0.55" stop-color="#eef4f8"/><stop offset="1" stop-color="#b9cbd8"/></linearGradient><linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a98a"/><stop offset="0.5" stop-color="#a8836a"/><stop offset="1" stop-color="#c7a588"/></linearGradient></defs><rect x="-420" y="-2850" width="3500" height="3180" fill="white"/><rect x="-150.0" y="-2520.0" width="150.0" height="2580.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<rect x="-150.0" y="-2540.0" width="3000.0" height="80.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<line x1="-150.0" y1="0.0" x2="2850.0" y2="0.0" stroke="#222" stroke-width="4" />
+<rect x="-150.0" y="0.0" width="3000.0" height="60.0" fill="#efe7da" stroke="#999" stroke-width="2" />
+<text x="-75.0" y="-1230.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-90 -75.0 -1230.0)">Бетонная перегородка</text>
+<text x="1300.0" y="-2485.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#333" font-weight="normal">Потолок — бетонная плита</text>
+<rect x="2584.0" y="-2455.0" width="16.0" height="2455.0" fill="#f4f1ea" stroke="#222" stroke-width="4" />
+<rect x="879.5" y="-838.0" width="825.0" height="800.0" fill="#efe6d6" stroke="#666" stroke-width="2" />
+<rect x="879.5" y="-850.0" width="825.0" height="12.0" fill="#b9bec4" stroke="#666" stroke-width="1.5" />
+<rect x="879.5" y="-1610.0" width="825.0" height="760.0" fill="url(#bronze)" stroke="#666" stroke-width="2" />
+<line x1="1003.2" y1="-1040.0" x2="1250.8" y2="-1268.0" stroke="#ffffff" stroke-width="10" opacity="0.8"/>
+<line x1="1085.8" y1="-1002.0" x2="1292.0" y2="-1192.0" stroke="#ffffff" stroke-width="5" opacity="0.8"/>
+<rect x="879.5" y="-1622.0" width="825.0" height="12.0" fill="#b9bec4" stroke="#666" stroke-width="1.5" />
+<rect x="879.5" y="-2407.0" width="825.0" height="785.0" fill="#efe6d6" stroke="#666" stroke-width="2" />
+<rect x="854.5" y="-2430.0" width="25.0" height="2415.0" fill="#b9bec4" stroke="#555" stroke-width="2" />
+<rect x="1704.5" y="-2430.0" width="25.0" height="2415.0" fill="#b9bec4" stroke="#555" stroke-width="2" />
+<rect x="879.5" y="-38.0" width="825.0" height="23.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<rect x="879.5" y="-2430.0" width="825.0" height="23.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<text x="1292.0" y="-2290.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" text-anchor="middle" fill="#333" font-weight="bold">Д2</text>
+<text x="1292.0" y="-2230.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="32" text-anchor="middle" fill="#444" font-weight="normal">задняя полоса</text>
+<rect x="30.0" y="-838.0" width="825.0" height="800.0" fill="#efe6d6" stroke="#666" stroke-width="2" />
+<rect x="30.0" y="-850.0" width="825.0" height="12.0" fill="#b9bec4" stroke="#666" stroke-width="1.5" />
+<rect x="30.0" y="-1610.0" width="825.0" height="760.0" fill="url(#bronze)" stroke="#666" stroke-width="2" />
+<line x1="153.8" y1="-1040.0" x2="401.2" y2="-1268.0" stroke="#ffffff" stroke-width="10" opacity="0.8"/>
+<line x1="236.2" y1="-1002.0" x2="442.5" y2="-1192.0" stroke="#ffffff" stroke-width="5" opacity="0.8"/>
+<rect x="30.0" y="-1622.0" width="825.0" height="12.0" fill="#b9bec4" stroke="#666" stroke-width="1.5" />
+<rect x="30.0" y="-2407.0" width="825.0" height="785.0" fill="#efe6d6" stroke="#666" stroke-width="2" />
+<rect x="5.0" y="-2430.0" width="25.0" height="2415.0" fill="#b9bec4" stroke="#555" stroke-width="2" />
+<rect x="855.0" y="-2430.0" width="25.0" height="2415.0" fill="#b9bec4" stroke="#555" stroke-width="2" />
+<rect x="30.0" y="-38.0" width="825.0" height="23.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<rect x="30.0" y="-2430.0" width="825.0" height="23.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<text x="442.5" y="-2290.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" text-anchor="middle" fill="#333" font-weight="bold">Д1</text>
+<text x="442.5" y="-2230.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="32" text-anchor="middle" fill="#444" font-weight="normal">передняя полоса</text>
+<rect x="1729.0" y="-838.0" width="825.0" height="800.0" fill="#efe6d6" stroke="#666" stroke-width="2" />
+<rect x="1729.0" y="-850.0" width="825.0" height="12.0" fill="#b9bec4" stroke="#666" stroke-width="1.5" />
+<rect x="1729.0" y="-1610.0" width="825.0" height="760.0" fill="url(#bronze)" stroke="#666" stroke-width="2" />
+<line x1="1852.8" y1="-1040.0" x2="2100.2" y2="-1268.0" stroke="#ffffff" stroke-width="10" opacity="0.8"/>
+<line x1="1935.2" y1="-1002.0" x2="2141.5" y2="-1192.0" stroke="#ffffff" stroke-width="5" opacity="0.8"/>
+<rect x="1729.0" y="-1622.0" width="825.0" height="12.0" fill="#b9bec4" stroke="#666" stroke-width="1.5" />
+<rect x="1729.0" y="-2407.0" width="825.0" height="785.0" fill="#efe6d6" stroke="#666" stroke-width="2" />
+<rect x="1704.0" y="-2430.0" width="25.0" height="2415.0" fill="#b9bec4" stroke="#555" stroke-width="2" />
+<rect x="2554.0" y="-2430.0" width="25.0" height="2415.0" fill="#b9bec4" stroke="#555" stroke-width="2" />
+<rect x="1729.0" y="-38.0" width="825.0" height="23.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<rect x="1729.0" y="-2430.0" width="825.0" height="23.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<text x="2141.5" y="-2290.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" text-anchor="middle" fill="#333" font-weight="bold">Д3</text>
+<text x="2141.5" y="-2230.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="32" text-anchor="middle" fill="#444" font-weight="normal">передняя полоса</text>
+<rect x="0.0" y="-2460.0" width="2584.0" height="30.0" fill="#d5d9dd" stroke="#555" stroke-width="2" />
+<rect x="0.0" y="-10.0" width="2584.0" height="10.0" fill="#d5d9dd" stroke="#555" stroke-width="2" />
+<line x1="0.0" y1="0.0" x2="0.0" y2="182.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="2600.0" y1="0.0" x2="2600.0" y2="182.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="0.0" y1="170.0" x2="2600.0" y2="170.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="-12.0" y1="182.0" x2="12.0" y2="158.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="2588.0" y1="182.0" x2="2612.0" y2="158.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="1300.0" y="158.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="middle" fill="#1a4f8a" font-weight="normal">L = 2600 (с боковиной)</text>
+<line x1="0.0" y1="0.0" x2="0.0" y2="122.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="2584.0" y1="0.0" x2="2584.0" y2="122.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="0.0" y1="110.0" x2="2584.0" y2="110.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="-12.0" y1="122.0" x2="12.0" y2="98.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="2572.0" y1="122.0" x2="2596.0" y2="98.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="1292.0" y="98.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal">ширина проёма 2584</text>
+<line x1="5.0" y1="-2540.0" x2="5.0" y2="-2642.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="880.0" y1="-2540.0" x2="880.0" y2="-2642.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="5.0" y1="-2630.0" x2="880.0" y2="-2630.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="-7.0" y1="-2618.0" x2="17.0" y2="-2642.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="868.0" y1="-2618.0" x2="892.0" y2="-2642.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="442.5" y="-2642.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal">дверь Д1: 875</text>
+<line x1="854.5" y1="-2540.0" x2="854.5" y2="-2752.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="1729.5" y1="-2540.0" x2="1729.5" y2="-2752.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="854.5" y1="-2740.0" x2="1729.5" y2="-2740.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="842.5" y1="-2728.0" x2="866.5" y2="-2752.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="1717.5" y1="-2728.0" x2="1741.5" y2="-2752.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="1292.0" y="-2752.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal">дверь Д2: 875</text>
+<line x1="1704.0" y1="-2540.0" x2="1704.0" y2="-2642.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="2579.0" y1="-2540.0" x2="2579.0" y2="-2642.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="1704.0" y1="-2630.0" x2="2579.0" y2="-2630.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="1692.0" y1="-2618.0" x2="1716.0" y2="-2642.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="2567.0" y1="-2618.0" x2="2591.0" y2="-2642.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="2141.5" y="-2642.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal">дверь Д3: 875</text>
+<line x1="-150.0" y1="0.0" x2="-238.0" y2="0.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="-150.0" y1="-2460.0" x2="-238.0" y2="-2460.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="-250.0" y1="0.0" x2="-250.0" y2="-2460.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="-262.0" y1="12.0" x2="-238.0" y2="-12.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="-262.0" y1="-2448.0" x2="-238.0" y2="-2472.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="-264.0" y="-1230.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -264.0 -1230.0)">H = 2460</text>
+<line x1="2600.0" y1="-15.0" x2="2718.0" y2="-15.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="2600.0" y1="-2430.0" x2="2718.0" y2="-2430.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="2730.0" y1="-15.0" x2="2730.0" y2="-2430.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="2718.0" y1="-3.0" x2="2742.0" y2="-27.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="2718.0" y1="-2418.0" x2="2742.0" y2="-2442.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="2774.0" y="-1222.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 2774.0 -1222.5)">дверь 2415</text>
+<text x="2650.0" y="-630.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-90 2650.0 -630.0)">Новая боковина 16</text>
+<text x="1330.0" y="280.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="50" text-anchor="middle" fill="#111" font-weight="bold">Вариант C «Дизайн»: лакобель + бронзовое зеркало</text></svg>

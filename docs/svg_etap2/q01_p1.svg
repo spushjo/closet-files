@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="1439" viewBox="-520 -3135 2130 4111"><defs><pattern id="hatch" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="30" stroke="#999" stroke-width="3"/></pattern><pattern id="hatchs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1"/></pattern><pattern id="waste" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9a3a3" stroke-width="3"/></pattern></defs><rect x="-520" y="-3135" width="2130" height="4111" fill="white"/><rect x="0.0" y="-2455.0" width="450.0" height="2455.0" fill="#f3efe6" stroke="#222" stroke-width="4" />
+<line x1="0.0" y1="0.0" x2="0.0" y2="-2455.0" stroke="#c0392b" stroke-width="16" />
+<line x1="0.0" y1="-2455.0" x2="450.0" y2="-2455.0" stroke="#1f78b4" stroke-width="8" />
+<line x1="0.0" y1="0.0" x2="450.0" y2="0.0" stroke="#1f78b4" stroke-width="8" />
+<text x="225.0" y="-2895.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="56" text-anchor="middle" fill="#111" font-weight="bold">Пласть со стороны С4 (внутренняя)</text>
+<text x="-60.0" y="-1227.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-90 -60.0 -1227.5)">передняя кромка (к дверям)</text>
+<text x="520.0" y="-330.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="44" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-90 520.0 -330.0)">задняя кромка</text>
+<text x="225.0" y="80.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="46" text-anchor="middle" fill="#333" font-weight="normal">нижний торец</text>
+<line x1="0.0" y1="-2455.0" x2="0.0" y2="-2797.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="450.0" y1="-2455.0" x2="450.0" y2="-2797.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="-2785.0" x2="450.0" y2="-2785.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-15.6" y1="-2769.4" x2="15.6" y2="-2800.6" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="434.4" y1="-2769.4" x2="465.6" y2="-2800.6" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="225.0" y="-2800.6" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="middle" fill="#1a4f8a" font-weight="normal">450</text>
+<line x1="0.0" y1="0.0" x2="-198.0" y2="0.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="-2455.0" x2="-198.0" y2="-2455.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-210.0" y1="0.0" x2="-210.0" y2="-2455.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-225.6" y1="15.6" x2="-194.4" y2="-15.6" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-225.6" y1="-2439.4" x2="-194.4" y2="-2470.6" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-228.2" y="-1227.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -228.2 -1227.5)">2455</text>
+<circle cx="37.0" cy="-310.0" r="16" fill="none" stroke="#c0392b" stroke-width="5"/>
+<line x1="15.0" y1="-310.0" x2="59.0" y2="-310.0" stroke="#c0392b" stroke-width="3" />
+<line x1="37.0" y1="-288.0" x2="37.0" y2="-332.0" stroke="#c0392b" stroke-width="3" />
+<circle cx="37.0" cy="-841.0" r="16" fill="none" stroke="#c0392b" stroke-width="5"/>
+<line x1="15.0" y1="-841.0" x2="59.0" y2="-841.0" stroke="#c0392b" stroke-width="3" />
+<line x1="37.0" y1="-819.0" x2="37.0" y2="-863.0" stroke="#c0392b" stroke-width="3" />
+<circle cx="263.0" cy="-310.0" r="16" fill="none" stroke="#c0392b" stroke-width="5"/>
+<line x1="241.0" y1="-310.0" x2="285.0" y2="-310.0" stroke="#c0392b" stroke-width="3" />
+<line x1="263.0" y1="-288.0" x2="263.0" y2="-332.0" stroke="#c0392b" stroke-width="3" />
+<circle cx="263.0" cy="-841.0" r="16" fill="none" stroke="#c0392b" stroke-width="5"/>
+<line x1="241.0" y1="-841.0" x2="285.0" y2="-841.0" stroke="#c0392b" stroke-width="3" />
+<line x1="263.0" y1="-819.0" x2="263.0" y2="-863.0" stroke="#c0392b" stroke-width="3" />
+<line x1="710.0" y1="-2455.0" x2="710.0" y2="-310.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="470.0" y1="-2455.0" x2="730.0" y2="-2455.0" stroke="#1a4f8a" stroke-width="1.8" />
+<text x="750.0" y="-2440.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#1a4f8a" font-weight="normal">0 (верхний торец)</text>
+<line x1="470.0" y1="-841.0" x2="730.0" y2="-841.0" stroke="#1a4f8a" stroke-width="1.5" stroke-dasharray="10 8"/>
+<line x1="696.0" y1="-827.0" x2="724.0" y2="-855.0" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="750.0" y="-826.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#1a4f8a" font-weight="normal">1614</text>
+<line x1="470.0" y1="-310.0" x2="730.0" y2="-310.0" stroke="#1a4f8a" stroke-width="1.5" stroke-dasharray="10 8"/>
+<line x1="696.0" y1="-296.0" x2="724.0" y2="-324.0" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="750.0" y="-295.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#1a4f8a" font-weight="normal">2145</text>
+<text x="720.0" y="-2565.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="44" text-anchor="middle" fill="#1a4f8a" font-weight="normal">от верхнего торца</text>
+<line x1="0.0" y1="-841.0" x2="0.0" y2="-2547.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="37.0" y1="-841.0" x2="37.0" y2="-2547.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="-2535.0" x2="37.0" y2="-2535.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-13.8" y1="-2521.2" x2="13.8" y2="-2548.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="23.2" y1="-2521.2" x2="50.8" y2="-2548.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-30.0" y="-2520.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="46" text-anchor="end" fill="#1a4f8a" font-weight="normal">37</text>
+<line x1="0.0" y1="-841.0" x2="0.0" y2="-2622.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="263.0" y1="-841.0" x2="263.0" y2="-2622.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="-2610.0" x2="263.0" y2="-2610.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-13.8" y1="-2596.2" x2="13.8" y2="-2623.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="249.2" y1="-2596.2" x2="276.8" y2="-2623.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="131.5" y="-2623.8" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="46" text-anchor="middle" fill="#1a4f8a" font-weight="normal">263</text>
+<text x="-500.0" y="200.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">Из цеха — без отверстий. Отверстия Ø5 × 10 под полки С4 сверлить после</text>
+<text x="-500.0" y="268.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">установки П1:</text>
+<text x="-500.0" y="336.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">высоту переносить лазером с отверстий П3.3 (оси 310 и 841 от пола), 37 и</text>
+<text x="-500.0" y="404.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">263 от передней кромки.</text>
+<text x="-500.0" y="472.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">Задняя кромка без кромки — подгонка по стене. Внешняя пласть видна из</text>
+<text x="-500.0" y="540.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">коридора: беречь от царапин.</text>
+<text x="-500.0" y="608.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">Уголки: к стене h 200 / 1200 / 2200, к потолку на глубине 300, 2 — под П4.</text>
+<text x="-500.0" y="-3035.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="start" fill="#111" font-weight="bold">П1 — боковина правая видимая, 1 шт.</text>
+<line x1="-480.0" y1="716.0" x2="-390.0" y2="716.0" stroke="#c0392b" stroke-width="16" />
+<text x="-360.0" y="730.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">кромка 2 мм</text>
+<line x1="470.0" y1="716.0" x2="560.0" y2="716.0" stroke="#1f78b4" stroke-width="8" />
+<text x="590.0" y="730.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">кромка 0,4 мм</text>
+<circle cx="-435.0" cy="786.0" r="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="-360.0" y="800.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">сквозное Ø5</text>
+<circle cx="515.0" cy="786.0" r="14" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="590.0" y="800.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">глухое Ø5 × 8 на этой пласти</text>
+<circle cx="-435.0" cy="856.0" r="16" fill="none" stroke="#c0392b" stroke-width="5"/>
+<line x1="-457.0" y1="856.0" x2="-413.0" y2="856.0" stroke="#c0392b" stroke-width="3" />
+<line x1="-435.0" y1="878.0" x2="-435.0" y2="834.0" stroke="#c0392b" stroke-width="3" />
+<text x="-360.0" y="870.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">сверлить по месту</text>
+<circle cx="515.0" cy="856.0" r="18" fill="#222" stroke="#222" stroke-width="2"/>
+<circle cx="515.0" cy="856.0" r="32" fill="none" stroke="#222" stroke-width="3"/>
+<text x="590.0" y="870.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">Ø5,5 с зенковкой (к бетону)</text></svg>

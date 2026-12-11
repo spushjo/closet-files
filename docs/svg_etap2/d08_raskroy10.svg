@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1302" height="2134" viewBox="-150 -4820 3100 5080"><defs><pattern id="hatch" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="30" stroke="#999" stroke-width="3"/></pattern><pattern id="hatchs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1"/></pattern><pattern id="waste" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9a3a3" stroke-width="3"/></pattern></defs><rect x="-150" y="-4820" width="3100" height="5080" fill="white"/><rect x="0.0" y="-4560.0" width="2800.0" height="2070.0" fill="url(#waste)" stroke="#222" stroke-width="3" />
+<rect x="10.0" y="-4550.0" width="2780.0" height="2050.0" fill="#fbe9e9" stroke="#c55" stroke-width="1.5" stroke-dasharray="10 6"/>
+<rect x="10.0" y="-4550.0" width="2358.0" height="627.0" fill="#f4f4f0" stroke="#222" stroke-width="2.5" />
+<text x="1189.0" y="-4246.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="42" text-anchor="middle" fill="#111" font-weight="bold">В  2358×627</text>
+<rect x="10.0" y="-3919.0" width="2358.0" height="627.0" fill="#f4f4f0" stroke="#222" stroke-width="2.5" />
+<text x="1189.0" y="-3615.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="42" text-anchor="middle" fill="#111" font-weight="bold">В  2358×627</text>
+<rect x="10.0" y="-3288.0" width="2358.0" height="627.0" fill="#f4f4f0" stroke="#222" stroke-width="2.5" />
+<text x="1189.0" y="-2984.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="42" text-anchor="middle" fill="#111" font-weight="bold">В  2358×627</text>
+<text x="0.0" y="-4600.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="44" text-anchor="start" fill="#111" font-weight="bold">Лист 3 — ЛМДФ 10: 2800 × 2070; обрезка 10 по периметру, пропил 4; использование 76.5 %</text>
+<line x1="0.0" y1="-2490.0" x2="0.0" y2="-2408.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="2800.0" y1="-2490.0" x2="2800.0" y2="-2408.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="-2420.0" x2="2800.0" y2="-2420.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-10.2" y1="-2409.8" x2="10.2" y2="-2430.2" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="2789.8" y1="-2409.8" x2="2810.2" y2="-2430.2" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="1400.0" y="-2430.2" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal">2800</text>
+<line x1="0.0" y1="-2490.0" x2="-48.0" y2="-2490.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="-4560.0" x2="-48.0" y2="-4560.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-60.0" y1="-2490.0" x2="-60.0" y2="-4560.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-70.2" y1="-2479.8" x2="-49.8" y2="-2500.2" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-70.2" y1="-4549.8" x2="-49.8" y2="-4570.2" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-71.9" y="-3525.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -71.9 -3525.0)">2070</text>
+<rect x="0.0" y="-2070.0" width="2800.0" height="2070.0" fill="url(#waste)" stroke="#222" stroke-width="3" />
+<rect x="10.0" y="-2060.0" width="2780.0" height="2050.0" fill="#fbe9e9" stroke="#c55" stroke-width="1.5" stroke-dasharray="10 6"/>
+<rect x="10.0" y="-2060.0" width="2358.0" height="627.0" fill="#f4f4f0" stroke="#222" stroke-width="2.5" />
+<text x="1189.0" y="-1756.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="42" text-anchor="middle" fill="#111" font-weight="bold">В  2358×627</text>
+<text x="1400.0" y="-714.5" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="middle" fill="#7a3b3b" font-weight="normal">остаток: подкладки 10 мм, шаблон для полкодержателей</text>
+<text x="0.0" y="-2110.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="44" text-anchor="start" fill="#111" font-weight="bold">Лист 4 — ЛМДФ 10: 2800 × 2070; обрезка 10 по периметру, пропил 4; использование 25.5 %</text>
+<line x1="0.0" y1="0.0" x2="0.0" y2="82.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="2800.0" y1="0.0" x2="2800.0" y2="82.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="70.0" x2="2800.0" y2="70.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-10.2" y1="80.2" x2="10.2" y2="59.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="2789.8" y1="80.2" x2="2810.2" y2="59.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="1400.0" y="59.8" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal">2800</text>
+<line x1="0.0" y1="0.0" x2="-48.0" y2="0.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="-2070.0" x2="-48.0" y2="-2070.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-60.0" y1="0.0" x2="-60.0" y2="-2070.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-70.2" y1="10.2" x2="-49.8" y2="-10.2" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-70.2" y1="-2059.8" x2="-49.8" y2="-2080.2" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-71.9" y="-1035.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -71.9 -1035.0)">2070</text></svg>

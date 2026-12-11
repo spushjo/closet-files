@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1548" viewBox="-400.9 -2808.6 3625.1 3506.5"><rect x="-400.9" y="-2808.6" width="3625.1" height="3506.5" fill="white"/><polygon points="2832.4,-144.6 2874.5,-180.0 2874.5,-2640.0 2832.4,-2604.6" fill="#b1afaa" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="52.4,-2604.6 2832.4,-2604.6 2874.5,-2640.0 94.5,-2640.0" fill="#e8e4de" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="52.4,-144.6 2832.4,-144.6 2832.4,-2604.6 52.4,-2604.6" fill="#d9d6d0" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2699.1,175.0 3032.4,-104.6 3032.4,-144.6 2699.1,135.0" fill="#c3bfb6" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="-280.9,135.0 2699.1,135.0 3032.4,-144.6 52.4,-144.6" fill="#fff9ee" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="-280.9,175.0 2699.1,175.0 2699.1,135.0 -280.9,135.0" fill="#efe9df" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="0.0,-0.0 172.4,-144.6 172.4,-2604.6 0.0,-2460.0" fill="#b1afaa" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="-120.0,-2460.0 0.0,-2460.0 172.4,-2604.6 52.4,-2604.6" fill="#e8e4de" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="-120.0,-0.0 0.0,-0.0 0.0,-2460.0 -120.0,-2460.0" fill="#d9d6d0" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<line x1="0.0" y1="-2460.0" x2="172.4" y2="-2604.6" stroke="#777" stroke-width="2.5" stroke-dasharray="18 10"/>
+<line x1="172.4" y1="-2604.6" x2="2832.4" y2="-2604.6" stroke="#777" stroke-width="2.5" stroke-dasharray="18 10"/>
+<text x="72.4" y="-2654.6" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="start" fill="#666" font-weight="normal">потолок (бетон)</text>
+<line x1="172.4" y1="-2104.6" x2="2772.4" y2="-2104.6" stroke="#c0392b" stroke-width="6" stroke-dasharray="30 12"/>
+<line x1="0.0" y1="-1960.0" x2="172.4" y2="-2104.6" stroke="#c0392b" stroke-width="6" stroke-dasharray="30 12"/>
+<line x1="2272.4" y1="-2104.6" x2="2572.4" y2="-2404.6" stroke="#333" stroke-width="3"/>
+<circle cx="2272.4" cy="-2104.6" r="9" fill="#333"/>
+<circle cx="2618.4" cy="-2404.6" r="46" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
+<text x="2618.4" y="-2383.6" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#fff">1</text>
+<text x="2676.4" y="-2382.2" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="start" fill="#111" font-weight="bold">1960</text>
+<line x1="906.4" y1="-144.6" x2="906.4" y2="-2104.6" stroke="#1f4e8c" stroke-width="5" stroke-dasharray="18 9"/>
+<text x="896.4" y="-2264.6" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="middle" fill="#1f4e8c" font-weight="bold">734</text>
+<line x1="1632.4" y1="-144.6" x2="1632.4" y2="-2104.6" stroke="#1f4e8c" stroke-width="5" stroke-dasharray="18 9"/>
+<text x="1622.4" y="-2264.6" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="middle" fill="#1f4e8c" font-weight="bold">1460</text>
+<line x1="2198.4" y1="-144.6" x2="2198.4" y2="-2104.6" stroke="#1f4e8c" stroke-width="5" stroke-dasharray="18 9"/>
+<text x="2188.4" y="-2264.6" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="middle" fill="#1f4e8c" font-weight="bold">2026</text>
+<line x1="1632.4" y1="-1044.6" x2="2052.4" y2="-984.6" stroke="#333" stroke-width="3"/>
+<circle cx="1632.4" cy="-1044.6" r="9" fill="#333"/>
+<circle cx="2098.4" cy="-984.6" r="46" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
+<text x="2098.4" y="-963.6" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#fff">2</text>
+<line x1="-120.0" y1="-0.0" x2="2820.0" y2="-0.0" stroke="#c0392b" stroke-width="6" stroke-dasharray="30 12"/>
+<line x1="500.0" y1="-0.0" x2="300.0" y2="320.0" stroke="#333" stroke-width="3"/>
+<circle cx="500.0" cy="-0.0" r="9" fill="#333"/>
+<circle cx="254.0" cy="320.0" r="46" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
+<text x="254.0" y="341.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#fff">3</text>
+<line x1="2584.0" y1="-0.0" x2="2756.4" y2="-144.6" stroke="#c0392b" stroke-width="6"/>
+<line x1="2584.0" y1="-2460.0" x2="2756.4" y2="-2604.6" stroke="#c0392b" stroke-width="6" stroke-dasharray="20 10"/>
+<line x1="2584.0" y1="-0.0" x2="2584.0" y2="-2460.0" stroke="#c0392b" stroke-width="3" stroke-dasharray="10 12"/>
+<line x1="2668.3" y1="-70.7" x2="3008.3" y2="229.3" stroke="#333" stroke-width="3"/>
+<circle cx="2668.3" cy="-70.7" r="9" fill="#333"/>
+<circle cx="3054.3" cy="229.3" r="46" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
+<text x="3054.3" y="250.3" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#fff">4</text>
+<line x1="38.3" y1="-32.1" x2="2638.3" y2="-32.1" stroke="#2c7a2c" stroke-width="5" stroke-dasharray="14 10"/>
+<line x1="1338.3" y1="-32.1" x2="1078.3" y2="527.9" stroke="#333" stroke-width="3"/>
+<circle cx="1338.3" cy="-32.1" r="9" fill="#333"/>
+<circle cx="1032.3" cy="527.9" r="46" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
+<text x="1032.3" y="548.9" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#fff">5</text>
+<line x1="2900.0" y1="-0.0" x2="3072.4" y2="-144.6" stroke="#1a4f8a" stroke-width="2.5"/>
+<circle cx="2900.0" cy="-0.0" r="5" fill="#1a4f8a"/>
+<circle cx="3072.4" cy="-144.6" r="5" fill="#1a4f8a"/>
+<g transform="translate(2986.2 -72.3) rotate(-40.0)"><rect x="-52.2" y="-57.0" width="104.4" height="69.0" fill="#fff" fill-opacity="0.85"/><text x="0" y="0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" text-anchor="middle" fill="#1a4f8a">450</text></g></svg>

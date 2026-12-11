@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1239" height="1239" viewBox="-300 -2700 2950 2950"><defs><pattern id="hatch" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#888" stroke-width="4"/></pattern><linearGradient id="mirror" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9f1f6"/><stop offset="0.45" stop-color="#c9d9e4"/><stop offset="0.55" stop-color="#eef4f8"/><stop offset="1" stop-color="#b9cbd8"/></linearGradient><linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a98a"/><stop offset="0.5" stop-color="#a8836a"/><stop offset="1" stop-color="#c7a588"/></linearGradient></defs><rect x="-300" y="-2700" width="2950" height="2950" fill="white"/><rect x="-150.0" y="-2520.0" width="150.0" height="2580.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<text x="-75.0" y="-1230.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="38" text-anchor="middle" fill="#333" font-weight="normal" transform="rotate(-90 -75.0 -1230.0)">Стена коридора (задняя)</text>
+<rect x="-150.0" y="-2540.0" width="900.0" height="80.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<line x1="-150.0" y1="0.0" x2="750.0" y2="0.0" stroke="#222" stroke-width="4" />
+<rect x="-150.0" y="0.0" width="900.0" height="60.0" fill="#efe7da" stroke="#999" stroke-width="2" />
+<rect x="10.0" y="-1976.0" width="340.0" height="16.0" fill="#e8dcc8" stroke="#333" stroke-width="2.5" />
+<rect x="25.0" y="-1960.0" width="300.0" height="35.0" fill="#999" stroke="#333" stroke-width="2" />
+<text x="175.0" y="-2010.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#111" font-weight="normal">штанга 300 под полкой</text>
+<rect x="60.0" y="-1870.0" width="40.0" height="1220.0" fill="#f1ede6" stroke="#aaa" stroke-width="2" />
+<rect x="115.0" y="-1870.0" width="40.0" height="1220.0" fill="#f1ede6" stroke="#aaa" stroke-width="2" />
+<rect x="170.0" y="-1870.0" width="40.0" height="1220.0" fill="#f1ede6" stroke="#aaa" stroke-width="2" />
+<rect x="225.0" y="-1870.0" width="40.0" height="1220.0" fill="#f1ede6" stroke="#aaa" stroke-width="2" />
+<rect x="280.0" y="-1870.0" width="40.0" height="1220.0" fill="#f1ede6" stroke="#aaa" stroke-width="2" />
+<rect x="350.0" y="-2460.0" width="100.0" height="2460.0" fill="#fdeaea" stroke="none" stroke-width="0" />
+<rect x="370.0" y="-2460.0" width="80.0" height="30.0" fill="#d5d9dd" stroke="#555" stroke-width="2" />
+<rect x="370.0" y="-10.0" width="80.0" height="10.0" fill="#d5d9dd" stroke="#555" stroke-width="2" />
+<rect x="385.0" y="-2430.0" width="20.0" height="2415.0" fill="#b9bec4" stroke="#555" stroke-width="2" />
+<rect x="420.0" y="-2430.0" width="20.0" height="2415.0" fill="#b9bec4" stroke="#555" stroke-width="2" />
+<text x="400.0" y="-1200.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="32" text-anchor="middle" fill="#a33" font-weight="normal" transform="rotate(-90 400.0 -1200.0)">зона дверей ≈100</text>
+<line x1="0.0" y1="0.0" x2="0.0" y2="142.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="450.0" y1="0.0" x2="450.0" y2="142.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="0.0" y1="130.0" x2="450.0" y2="130.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="-12.0" y1="142.0" x2="12.0" y2="118.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="438.0" y1="142.0" x2="462.0" y2="118.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="225.0" y="118.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal">D = 450</text>
+<line x1="0.0" y1="0.0" x2="0.0" y2="72.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="10.0" y1="0.0" x2="10.0" y2="72.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="0.0" y1="60.0" x2="10.0" y2="60.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="-12.0" y1="72.0" x2="12.0" y2="48.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="-2.0" y1="72.0" x2="22.0" y2="48.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="5.0" y="48.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="middle" fill="#1a4f8a" font-weight="normal"></text>
+<line x1="10.0" y1="0.0" x2="10.0" y2="72.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="350.0" y1="0.0" x2="350.0" y2="72.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="10.0" y1="60.0" x2="350.0" y2="60.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="-2.0" y1="72.0" x2="22.0" y2="48.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="338.0" y1="72.0" x2="362.0" y2="48.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="180.0" y="48.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1a4f8a" font-weight="normal">340</text>
+<line x1="350.0" y1="0.0" x2="350.0" y2="72.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="450.0" y1="0.0" x2="450.0" y2="72.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="350.0" y1="60.0" x2="450.0" y2="60.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="338.0" y1="72.0" x2="362.0" y2="48.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="438.0" y1="72.0" x2="462.0" y2="48.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="400.0" y="48.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1a4f8a" font-weight="normal">100</text>
+<text x="225.0" y="230.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="44" text-anchor="middle" fill="#111" font-weight="bold">Разрез по глубине</text>
+<rect x="940.0" y="-810.0" width="1020.0" height="60.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<text x="1450.0" y="-840.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#333" font-weight="normal">задняя стена</text>
+<rect x="940.0" y="-750.0" width="60.0" height="450.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<rect x="1000.0" y="-740.0" width="851.0" height="340.0" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="14 8"/>
+<rect x="1851.0" y="-750.0" width="16.0" height="450.0" fill="#e8dcc8" stroke="#333" stroke-width="2" />
+<rect x="1000.0" y="-350.0" width="851.0" height="20.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<rect x="1000.0" y="-380.0" width="851.0" height="20.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<text x="1425.0" y="-250.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="32" text-anchor="middle" fill="#333" font-weight="normal">фасад (двери)</text>
+<rect x="1413.0" y="-720.0" width="24.0" height="300.0" fill="#999" stroke="#333" stroke-width="2" />
+<line x1="1205.0" y1="-450.0" x2="1645.0" y2="-450.0" stroke="#2c7a2c" stroke-width="6" />
+<line x1="1205.0" y1="-520.0" x2="1645.0" y2="-520.0" stroke="#2c7a2c" stroke-width="6" />
+<line x1="1205.0" y1="-590.0" x2="1645.0" y2="-590.0" stroke="#2c7a2c" stroke-width="6" />
+<line x1="1205.0" y1="-660.0" x2="1645.0" y2="-660.0" stroke="#2c7a2c" stroke-width="6" />
+<text x="1425.0" y="-180.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#2c7a2c" font-weight="normal">плечики 440 — помещаются (вдоль шкафа)</text>
+<line x1="1000.0" y1="-300.0" x2="1000.0" y2="-58.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="1851.0" y1="-300.0" x2="1851.0" y2="-58.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="1000.0" y1="-70.0" x2="1851.0" y2="-70.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="988.0" y1="-58.0" x2="1012.0" y2="-82.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="1839.0" y1="-58.0" x2="1863.0" y2="-82.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="1425.5" y="-82.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1a4f8a" font-weight="normal">секция 851</text>
+<line x1="1851.0" y1="-400.0" x2="1948.0" y2="-400.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="1851.0" y1="-740.0" x2="1948.0" y2="-740.0" stroke="#1a4f8a" stroke-width="2" />
+<line x1="1960.0" y1="-400.0" x2="1960.0" y2="-740.0" stroke="#1a4f8a" stroke-width="2.5" />
+<line x1="1948.0" y1="-388.0" x2="1972.0" y2="-412.0" stroke="#1a4f8a" stroke-width="3" />
+<line x1="1948.0" y1="-728.0" x2="1972.0" y2="-752.0" stroke="#1a4f8a" stroke-width="3" />
+<text x="2004.0" y="-570.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 2004.0 -570.0)">340</text>
+<text x="1425.0" y="30.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="36" text-anchor="middle" fill="#2c7a2c" font-weight="bold">План секции 1: штанга вдоль глубины — ПОДХОДИТ</text>
+<rect x="940.0" y="-2060.0" width="1020.0" height="60.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<rect x="940.0" y="-2000.0" width="60.0" height="450.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<rect x="1000.0" y="-1990.0" width="851.0" height="340.0" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="14 8"/>
+<rect x="1000.0" y="-1600.0" width="851.0" height="20.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<rect x="1000.0" y="-1630.0" width="851.0" height="20.0" fill="#b9bec4" stroke="#555" stroke-width="1.5" />
+<line x1="1040.0" y1="-1820.0" x2="1810.0" y2="-1820.0" stroke="#999" stroke-width="20" />
+<line x1="1120.0" y1="-1600.0" x2="1120.0" y2="-2040.0" stroke="#c0392b" stroke-width="6" />
+<line x1="1270.0" y1="-1600.0" x2="1270.0" y2="-2040.0" stroke="#c0392b" stroke-width="6" />
+<line x1="1420.0" y1="-1600.0" x2="1420.0" y2="-2040.0" stroke="#c0392b" stroke-width="6" />
+<line x1="1570.0" y1="-1600.0" x2="1570.0" y2="-2040.0" stroke="#c0392b" stroke-width="6" />
+<line x1="1720.0" y1="-1600.0" x2="1720.0" y2="-2040.0" stroke="#c0392b" stroke-width="6" />
+<text x="1425.0" y="-1410.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="36" text-anchor="middle" fill="#c0392b" font-weight="bold">Продольная штанга (вдоль стены) — НЕ подходит</text>
+<text x="1425.0" y="-1460.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="30" text-anchor="middle" fill="#c0392b" font-weight="normal">плечики 440 > полезной глубины 340–350: упрутся в двери</text></svg>

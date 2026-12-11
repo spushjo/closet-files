@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672" height="704" viewBox="240 -2670 420 440"><defs><pattern id="hatch" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="30" stroke="#999" stroke-width="3"/></pattern><pattern id="hatchs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1"/></pattern><pattern id="waste" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9a3a3" stroke-width="3"/></pattern></defs><rect x="240" y="-2670" width="420" height="440" fill="white"/><rect x="240.0" y="-2620.0" width="420.0" height="160.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<rect x="240.0" y="-2455.0" width="210.0" height="150.0" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="300.0" y="-2400.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666" font-weight="normal">боковина П1</text>
+<text x="300.0" y="-2388.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="9" text-anchor="middle" fill="#666" font-weight="normal">(за сечением)</text>
+<rect x="370.0" y="-2460.0" width="80.0" height="30.0" fill="#d5d9dd" stroke="#333" stroke-width="1.5" />
+<line x1="390.0" y1="-2430.0" x2="390.0" y2="-2452.0" stroke="#555" stroke-width="1" />
+<line x1="410.0" y1="-2430.0" x2="410.0" y2="-2452.0" stroke="#555" stroke-width="1" />
+<line x1="430.0" y1="-2430.0" x2="430.0" y2="-2452.0" stroke="#555" stroke-width="1" />
+<rect x="406.0" y="-2500.0" width="8.0" height="40.0" fill="#fff3c4" stroke="#333" stroke-width="1" />
+<line x1="410.0" y1="-2458.0" x2="410.0" y2="-2505.0" stroke="#000" stroke-width="2" />
+<text x="470.0" y="-2520.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="10" text-anchor="start" fill="#111" font-weight="normal">дюбель 6×50 + шуруп 4,5×50</text>
+<text x="470.0" y="-2508.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="10" text-anchor="start" fill="#111" font-weight="normal">шаг ≤ 400, от торцов 50</text>
+<rect x="388.0" y="-2428.0" width="18.0" height="123.0" fill="#b9bec4" stroke="#555" stroke-width="1" />
+<rect x="424.0" y="-2428.0" width="18.0" height="123.0" fill="#b9bec4" stroke="#555" stroke-width="1" />
+<circle cx="397.0" cy="-2440.0" r="6" fill="#666" stroke="#222" stroke-width="2"/>
+<circle cx="433.0" cy="-2440.0" r="6" fill="#666" stroke="#222" stroke-width="2"/>
+<line x1="450.0" y1="-2305.0" x2="450.0" y2="-2465.0" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="458.0" y="-2290.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="10" text-anchor="start" fill="#c0392b" font-weight="normal">плоскость фасада = передняя</text>
+<text x="458.0" y="-2278.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="10" text-anchor="start" fill="#c0392b" font-weight="normal">кромка П1 = край направляющей</text>
+<text x="458.0" y="-2256.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="9" text-anchor="start" fill="#1f4e8c" font-weight="normal">* ширина профиля AS0713 — уточнить</text>
+<text x="458.0" y="-2245.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="9" text-anchor="start" fill="#1f4e8c" font-weight="normal">у дилера при заказе</text>
+<line x1="370.0" y1="-2305.0" x2="370.0" y2="-2260.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="450.0" y1="-2305.0" x2="450.0" y2="-2260.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="370.0" y1="-2272.0" x2="450.0" y2="-2272.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="366.7" y1="-2268.7" x2="373.3" y2="-2275.3" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="446.7" y1="-2268.7" x2="453.3" y2="-2275.3" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="410.0" y="-2275.3" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1a4f8a" font-weight="normal">≈80*</text>
+<text x="246.0" y="-2440.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="9" text-anchor="start" fill="#111" font-weight="normal">зазор 5 над П1 —</text>
+<text x="246.0" y="-2429.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="9" text-anchor="start" fill="#111" font-weight="normal">акриловый герметик</text>
+<line x1="340.0" y1="-2455.0" x2="349.0" y2="-2455.0" stroke="#333" stroke-width="1" />
+<text x="480.0" y="-2440.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="9" text-anchor="start" fill="#111" font-weight="normal">подкладки при перепаде</text>
+<text x="480.0" y="-2429.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="9" text-anchor="start" fill="#111" font-weight="normal">потолка > 3 мм</text>
+<rect x="240.0" y="-2670.0" width="420.0" height="50.0" fill="white" stroke="none" stroke-width="0" />
+<text x="450.0" y="-2638.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#111" font-weight="bold">У1. Верхняя направляющая к бетонному потолку</text></svg>

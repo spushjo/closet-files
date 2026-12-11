@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1281" height="1932" viewBox="-150 -4340 3050 4600"><defs><pattern id="hatch" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="30" stroke="#999" stroke-width="3"/></pattern><pattern id="hatchs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1"/></pattern><pattern id="waste" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9a3a3" stroke-width="3"/></pattern></defs><rect x="-150" y="-4340" width="3050" height="4600" fill="white"/><rect x="0.0" y="-4080.0" width="2750.0" height="1830.0" fill="url(#waste)" stroke="#222" stroke-width="3" />
+<rect x="10.0" y="-4070.0" width="2730.0" height="1810.0" fill="#fbe9e9" stroke="#c55" stroke-width="1.5" stroke-dasharray="10 6"/>
+<rect x="10.0" y="-4070.0" width="2455.0" height="450.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="1237.5" y="-3855.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="42" text-anchor="middle" fill="#111" font-weight="bold">П1  2455×450</text>
+<rect x="10.0" y="-3616.0" width="2568.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="1294.0" y="-3456.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="42" text-anchor="middle" fill="#111" font-weight="bold">П4  2568×340</text>
+<rect x="10.0" y="-3272.0" width="1955.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="987.5" y="-3112.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="42" text-anchor="middle" fill="#111" font-weight="bold">П3.1  1955×340</text>
+<rect x="1969.0" y="-3272.0" width="548.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="2243.0" y="-3112.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П7  548×340</text>
+<rect x="10.0" y="-2928.0" width="1955.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="987.5" y="-2768.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="42" text-anchor="middle" fill="#111" font-weight="bold">П3.2  1955×340</text>
+<rect x="1969.0" y="-2928.0" width="548.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="2243.0" y="-2768.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П7  548×340</text>
+<rect x="10.0" y="-2584.0" width="2440.0" height="300.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="1230.0" y="-2444.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="42" text-anchor="middle" fill="#111" font-weight="bold">П2  2440×300</text>
+<text x="0.0" y="-4120.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="44" text-anchor="start" fill="#111" font-weight="bold">Лист 1 — ЛДСП 16: 2750 × 1830; обрезка 10 по периметру, пропил 4; использование 87.7 %</text>
+<line x1="0.0" y1="-2250.0" x2="0.0" y2="-2168.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="2750.0" y1="-2250.0" x2="2750.0" y2="-2168.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="-2180.0" x2="2750.0" y2="-2180.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-10.2" y1="-2169.8" x2="10.2" y2="-2190.2" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="2739.8" y1="-2169.8" x2="2760.2" y2="-2190.2" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="1375.0" y="-2190.2" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal">2750</text>
+<line x1="0.0" y1="-2250.0" x2="-48.0" y2="-2250.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="-4080.0" x2="-48.0" y2="-4080.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-60.0" y1="-2250.0" x2="-60.0" y2="-4080.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-70.2" y1="-2239.8" x2="-49.8" y2="-2260.2" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-70.2" y1="-4069.8" x2="-49.8" y2="-4090.2" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-71.9" y="-3165.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -71.9 -3165.0)">1830</text>
+<rect x="0.0" y="-1830.0" width="2750.0" height="1830.0" fill="url(#waste)" stroke="#222" stroke-width="3" />
+<rect x="10.0" y="-1820.0" width="2730.0" height="1810.0" fill="#fbe9e9" stroke="#c55" stroke-width="1.5" stroke-dasharray="10 6"/>
+<rect x="10.0" y="-1820.0" width="1955.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="987.5" y="-1660.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="42" text-anchor="middle" fill="#111" font-weight="bold">П3.3  1955×340</text>
+<rect x="1969.0" y="-1820.0" width="548.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="2243.0" y="-1660.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П7  548×340</text>
+<rect x="10.0" y="-1476.0" width="708.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="364.0" y="-1316.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П6  708×340</text>
+<rect x="722.0" y="-1476.0" width="708.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="1076.0" y="-1316.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П6  708×340</text>
+<rect x="1434.0" y="-1476.0" width="708.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="1788.0" y="-1316.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П6  708×340</text>
+<rect x="2146.0" y="-1476.0" width="548.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="2420.0" y="-1316.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П7  548×340</text>
+<rect x="10.0" y="-1132.0" width="708.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="364.0" y="-972.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П6  708×340</text>
+<rect x="722.0" y="-1132.0" width="708.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="1076.0" y="-972.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П6  708×340</text>
+<rect x="1434.0" y="-1132.0" width="708.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="1788.0" y="-972.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П6  708×340</text>
+<rect x="2146.0" y="-1132.0" width="474.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="2383.0" y="-972.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П5  474×340</text>
+<rect x="10.0" y="-788.0" width="708.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="364.0" y="-628.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П6  708×340</text>
+<rect x="722.0" y="-788.0" width="708.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="1076.0" y="-628.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П6  708×340</text>
+<rect x="1434.0" y="-788.0" width="708.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="1788.0" y="-628.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П6  708×340</text>
+<rect x="2146.0" y="-788.0" width="474.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="2383.0" y="-628.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П5  474×340</text>
+<rect x="10.0" y="-444.0" width="708.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="364.0" y="-284.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П6  708×340</text>
+<rect x="722.0" y="-444.0" width="474.0" height="340.0" fill="#ece3d3" stroke="#222" stroke-width="2.5" />
+<text x="959.0" y="-284.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#111" font-weight="bold">П5  474×340</text>
+<text x="0.0" y="-1870.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="44" text-anchor="start" fill="#111" font-weight="bold">Лист 2 — ЛДСП 16: 2750 × 1830; обрезка 10 по периметру, пропил 4; использование 78.1 %</text>
+<line x1="0.0" y1="0.0" x2="0.0" y2="82.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="2750.0" y1="0.0" x2="2750.0" y2="82.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="70.0" x2="2750.0" y2="70.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-10.2" y1="80.2" x2="10.2" y2="59.8" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="2739.8" y1="80.2" x2="2760.2" y2="59.8" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="1375.0" y="59.8" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal">2750</text>
+<line x1="0.0" y1="0.0" x2="-48.0" y2="0.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="0.0" y1="-1830.0" x2="-48.0" y2="-1830.0" stroke="#1a4f8a" stroke-width="1.8" />
+<line x1="-60.0" y1="0.0" x2="-60.0" y2="-1830.0" stroke="#1a4f8a" stroke-width="2.2" />
+<line x1="-70.2" y1="10.2" x2="-49.8" y2="-10.2" stroke="#1a4f8a" stroke-width="2.6" />
+<line x1="-70.2" y1="-1819.8" x2="-49.8" y2="-1840.2" stroke="#1a4f8a" stroke-width="2.6" />
+<text x="-71.9" y="-915.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="34" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -71.9 -915.0)">1830</text></svg>
