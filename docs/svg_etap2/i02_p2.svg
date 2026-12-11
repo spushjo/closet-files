@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1398" viewBox="-400.9 -2808.6 3553.2 3103.6"><rect x="-400.9" y="-2808.6" width="3553.2" height="3103.6" fill="white"/><polygon points="2832.4,-144.6 2874.5,-180.0 2874.5,-2640.0 2832.4,-2604.6" fill="#b1afaa" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1605" viewBox="-400.9 -2808.6 3553.2 3562.1"><rect x="-400.9" y="-2808.6" width="3553.2" height="3103.6" fill="white"/><polygon points="2832.4,-144.6 2874.5,-180.0 2874.5,-2640.0 2832.4,-2604.6" fill="#b1afaa" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="52.4,-2604.6 2832.4,-2604.6 2874.5,-2640.0 94.5,-2640.0" fill="#e8e4de" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="52.4,-144.6 2832.4,-144.6 2832.4,-2604.6 52.4,-2604.6" fill="#d9d6d0" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="2699.1,175.0 3032.4,-104.6 3032.4,-144.6 2699.1,135.0" fill="#c3bfb6" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
@@ -33,4 +33,4 @@
 <line x1="54.3" y1="-1532.1" x2="654.3" y2="-1952.1" stroke="#333" stroke-width="3"/>
 <circle cx="54.3" cy="-1532.1" r="9" fill="#333"/>
 <circle cx="700.3" cy="-1952.1" r="46" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
-<text x="700.3" y="-1931.1" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#fff">3</text></svg>
+<text x="700.3" y="-1931.1" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#fff">3</text><g id="stamp" font-family="Arial, sans-serif"><rect x="-400.9" y="295.0" width="3553.2" height="458.5" fill="white"/><rect x="-382.8" y="355.2" width="3517.1" height="380.3" fill="#f4f7fb" stroke="#1f4e8c" stroke-width="10.5"/><text x="-340.7" y="469.6" font-size="78.3" font-weight="bold" fill="#1f3a5f">Рис. 7.2. Шаг 4. Установка стойки П2</text><text x="-340.7" y="564.8" font-size="64.2" fill="#444">без масштаба · Шкаф-купе 2600 × 2460 × 450 · ред. 3 от 11.12.2026 · раздел 7.5</text><text x="-340.7" y="659.9" font-size="64.2" fill="#444">документации</text></g></svg>

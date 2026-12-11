@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="746" height="1439" viewBox="-520 -3135 2130 4111"><defs><pattern id="hatch" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="30" stroke="#999" stroke-width="3"/></pattern><pattern id="hatchs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1"/></pattern><pattern id="waste" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9a3a3" stroke-width="3"/></pattern></defs><rect x="-520" y="-3135" width="2130" height="4111" fill="white"/><rect x="0.0" y="-2455.0" width="450.0" height="2455.0" fill="#f3efe6" stroke="#222" stroke-width="4" />
+<svg xmlns="http://www.w3.org/2000/svg" width="746" height="1570" viewBox="-520 -3135 2130 4483.6"><defs><pattern id="hatch" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="30" stroke="#999" stroke-width="3"/></pattern><pattern id="hatchs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1"/></pattern><pattern id="waste" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9a3a3" stroke-width="3"/></pattern></defs><rect x="-520" y="-3135" width="2130" height="4179" fill="white"/><rect x="0.0" y="-2455.0" width="450.0" height="2455.0" fill="#f3efe6" stroke="#222" stroke-width="4" />
 <line x1="0.0" y1="0.0" x2="0.0" y2="-2455.0" stroke="#c0392b" stroke-width="16" />
 <line x1="0.0" y1="-2455.0" x2="450.0" y2="-2455.0" stroke="#1f78b4" stroke-width="8" />
 <line x1="0.0" y1="0.0" x2="450.0" y2="0.0" stroke="#1f78b4" stroke-width="8" />
@@ -53,25 +53,26 @@
 <line x1="249.2" y1="-2596.2" x2="276.8" y2="-2623.8" stroke="#1a4f8a" stroke-width="2.6" />
 <text x="131.5" y="-2623.8" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="46" text-anchor="middle" fill="#1a4f8a" font-weight="normal">263</text>
 <text x="-500.0" y="200.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">Из цеха — без отверстий. Отверстия Ø5 × 10 под полки С4 сверлить после</text>
-<text x="-500.0" y="268.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">установки П1:</text>
+<text x="-500.0" y="268.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">установки П1 (раздел 7.5, шаг 10):</text>
 <text x="-500.0" y="336.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">высоту переносить лазером с отверстий П3.3 (оси 310 и 841 от пола), 37 и</text>
 <text x="-500.0" y="404.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">263 от передней кромки.</text>
 <text x="-500.0" y="472.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">Задняя кромка без кромки — подгонка по стене. Внешняя пласть видна из</text>
 <text x="-500.0" y="540.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">коридора: беречь от царапин.</text>
-<text x="-500.0" y="608.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">Уголки: к стене h 200 / 1200 / 2200, к потолку на глубине 300, 2 — под П4.</text>
+<text x="-500.0" y="608.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">Уголки: к стене h 200 / 1200 / 2200, к потолку на глубине 300, 2 — под П4</text>
+<text x="-500.0" y="676.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">(узел У4, рис. 2.10).</text>
 <text x="-500.0" y="-3035.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="start" fill="#111" font-weight="bold">П1 — боковина правая видимая, 1 шт.</text>
-<line x1="-480.0" y1="716.0" x2="-390.0" y2="716.0" stroke="#c0392b" stroke-width="16" />
-<text x="-360.0" y="730.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">кромка 2 мм</text>
-<line x1="470.0" y1="716.0" x2="560.0" y2="716.0" stroke="#1f78b4" stroke-width="8" />
-<text x="590.0" y="730.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">кромка 0,4 мм</text>
-<circle cx="-435.0" cy="786.0" r="14" fill="#222" stroke="#222" stroke-width="2"/>
-<text x="-360.0" y="800.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">сквозное Ø5</text>
-<circle cx="515.0" cy="786.0" r="14" fill="#fff" stroke="#222" stroke-width="5"/>
-<text x="590.0" y="800.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">глухое Ø5 × 8 на этой пласти</text>
-<circle cx="-435.0" cy="856.0" r="16" fill="none" stroke="#c0392b" stroke-width="5"/>
-<line x1="-457.0" y1="856.0" x2="-413.0" y2="856.0" stroke="#c0392b" stroke-width="3" />
-<line x1="-435.0" y1="878.0" x2="-435.0" y2="834.0" stroke="#c0392b" stroke-width="3" />
-<text x="-360.0" y="870.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">сверлить по месту</text>
-<circle cx="515.0" cy="856.0" r="18" fill="#222" stroke="#222" stroke-width="2"/>
-<circle cx="515.0" cy="856.0" r="32" fill="none" stroke="#222" stroke-width="3"/>
-<text x="590.0" y="870.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">Ø5,5 с зенковкой (к бетону)</text></svg>
+<line x1="-480.0" y1="784.0" x2="-390.0" y2="784.0" stroke="#c0392b" stroke-width="16" />
+<text x="-360.0" y="798.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">кромка 2 мм</text>
+<line x1="470.0" y1="784.0" x2="560.0" y2="784.0" stroke="#1f78b4" stroke-width="8" />
+<text x="590.0" y="798.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">кромка 0,4 мм</text>
+<circle cx="-435.0" cy="854.0" r="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="-360.0" y="868.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">сквозное Ø5</text>
+<circle cx="515.0" cy="854.0" r="14" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="590.0" y="868.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">глухое Ø5 × 8 на этой пласти</text>
+<circle cx="-435.0" cy="924.0" r="16" fill="none" stroke="#c0392b" stroke-width="5"/>
+<line x1="-457.0" y1="924.0" x2="-413.0" y2="924.0" stroke="#c0392b" stroke-width="3" />
+<line x1="-435.0" y1="946.0" x2="-435.0" y2="902.0" stroke="#c0392b" stroke-width="3" />
+<text x="-360.0" y="938.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">сверлить по месту</text>
+<circle cx="515.0" cy="924.0" r="18" fill="#222" stroke="#222" stroke-width="2"/>
+<circle cx="515.0" cy="924.0" r="32" fill="none" stroke="#222" stroke-width="3"/>
+<text x="590.0" y="938.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">Ø5,5 с зенковкой (к бетону)</text><g id="stamp" font-family="Arial, sans-serif"><rect x="-520.0" y="1044.0" width="2130.0" height="304.6" fill="white"/><rect x="-508.0" y="1084.0" width="2106.0" height="252.6" fill="#f4f7fb" stroke="#1f4e8c" stroke-width="7.0"/><text x="-480.0" y="1160.0" font-size="52.0" font-weight="bold" fill="#1f3a5f">Лист 3.1. П1 — боковина правая</text><text x="-480.0" y="1223.2" font-size="42.6" fill="#444">М 1:20 · Шкаф-купе 2600 × 2460 × 450 · ред. 3 от 11.12.2026 · раздел 3.2</text><text x="-480.0" y="1286.4" font-size="42.6" fill="#444">документации</text></g></svg>

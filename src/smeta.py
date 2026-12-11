@@ -67,6 +67,7 @@ ROWS = [
  ("Фурнитура", "Aristo: шлегель 9×5 белый", "AA0956.VM150.WH000.CL", ARC + "sistema_4_v_1/shlegel_9kh5_belyy_cl_150_m/", "м", "1 м", f"{N_VERT} × {HD} мм = {N_VERT*HD/1000:.2f} м", SHLEG_M, 20.64, OK, AR, "в наличии"),
  ("Фурнитура", "Aristo: прищепка для шлегеля 9×5", "AA0040.VP000.BK000.CO", ARC + "sistema_standart/prishchepka_dlya_shlegelya_9kh5_chyern/", "шт.", "1 шт.", f"{N_VERT} × 2", N_VERT * 2, 11.98, OK, AR, "в наличии"),
  ("Фурнитура", "Aristo: стопор верхний", "AS0001.AP000.TR000.CY", ARC + "sistema_nova/stopor_verkhniy_cy/", "шт.", "1 шт.", f"{N_DOORS} × 2", N_DOORS * 2, 57.22, OK, AR, "в наличии"),
+ ("Фурнитура", "Aristo: уплотнитель нижней направляющей (закрывает пазы, гасит самопроизвольный ход двери)", "AA0100.VM100.TR000.RK", "https://chelyabinsk.aristo.expert/catalog/sistema_nova/uplotnitel_dlya_nizhney_napravlyayushchey_100_m/", "м", "1 м", "(2582 + 40) × 2 = 5,24 м", 6, 50.86, OK, AR, "в наличии"),
  ("Фурнитура", "Штанга выдвижная 300 мм, металлик, усиленная", "11098", VDMP + "veshalki/shtanga-vydvizhnaya-300-mm-metallik-usilennaya/", "шт.", "1 шт.", "2", 2, 290, VDMST, VDM, "по данным магазина"),
  ("Фурнитура", "Полкодержатель «дупло» 5×16 мм", "8940", SKMP + "polkoderzhatel_duplo_5kh16mm_8940/", "шт.", "упак. 100 шт.", f"{PINS} + 15 %", 100, 0.65, OK, SKM, "Есть в наличии > 50 шт."),
  ("Фурнитура", "Конфирмат 7×50 мм под шестигранник", "1715", VDMP + "vint-s-rezboi-pod-samorez/konfirmat-7-50-mm-pod-shestigr-evrovint/", "шт.", "1 шт.", f"{CONF} + 15 %", R(CONF), 2.50, VDMST, VDM, "по данным магазина"),
