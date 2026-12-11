@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1075" height="958" viewBox="-380 -860 2150 1915.0"><defs><pattern id="hatch" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="30" stroke="#999" stroke-width="3"/></pattern><pattern id="hatchs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1"/></pattern><pattern id="waste" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9a3a3" stroke-width="3"/></pattern></defs><rect x="-380" y="-860" width="2150" height="1734" fill="white"/><rect x="0.0" y="-340.0" width="474.0" height="340.0" fill="#f3efe6" stroke="#222" stroke-width="4" />
+<svg xmlns="http://www.w3.org/2000/svg" width="1075" height="1024" viewBox="-380 -860 2150 2047.0"><defs><pattern id="hatch" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="30" stroke="#999" stroke-width="3"/></pattern><pattern id="hatchs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1"/></pattern><pattern id="waste" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9a3a3" stroke-width="3"/></pattern></defs><rect x="-380" y="-860" width="2150" height="1866" fill="white"/><rect x="0.0" y="-340.0" width="474.0" height="340.0" fill="#f3efe6" stroke="#222" stroke-width="4" />
 <line x1="0.0" y1="0.0" x2="474.0" y2="0.0" stroke="#c0392b" stroke-width="16" />
 <line x1="0.0" y1="-340.0" x2="474.0" y2="-340.0" stroke="#1f78b4" stroke-width="8" />
 <line x1="0.0" y1="0.0" x2="0.0" y2="-340.0" stroke="#1f78b4" stroke-width="8" />
@@ -16,23 +16,25 @@
 <line x1="-165.6" y1="15.6" x2="-134.4" y2="-15.6" stroke="#1a4f8a" stroke-width="2.6" />
 <line x1="-165.6" y1="-324.4" x2="-134.4" y2="-355.6" stroke="#1a4f8a" stroke-width="2.6" />
 <text x="-168.2" y="-170.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="middle" fill="#1a4f8a" font-weight="normal" transform="rotate(-90 -168.2 -170.0)">340</text>
-<text x="-360.0" y="330.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">Без отверстий. Нижний торец (без кромки) стоит на П4, в него снизу через П4</text>
-<text x="-360.0" y="396.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">— 2 конфирмата (110 и 230).</text>
-<text x="-360.0" y="462.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">На чертеже деталь повёрнута: длина 474 — это высота стойки, кромка 0,4 — на</text>
-<text x="-360.0" y="528.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">верхнем торце (слева).</text>
-<line x1="-360.0" y1="634.0" x2="-270.0" y2="634.0" stroke="#c0392b" stroke-width="16" />
-<text x="-240.0" y="648.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">кромка 2 мм</text>
-<line x1="590.0" y1="634.0" x2="680.0" y2="634.0" stroke="#1f78b4" stroke-width="8" />
-<text x="710.0" y="648.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">кромка 0,4 мм</text>
-<circle cx="-315.0" cy="704.0" r="14" fill="#222" stroke="#222" stroke-width="2"/>
-<text x="-240.0" y="718.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">сквозное Ø5</text>
-<circle cx="635.0" cy="704.0" r="14" fill="#fff" stroke="#222" stroke-width="5"/>
-<text x="710.0" y="718.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">глухое Ø5 × 8 на этой пласти</text>
-<circle cx="-315.0" cy="774.0" r="16" fill="none" stroke="#c0392b" stroke-width="5"/>
-<line x1="-337.0" y1="774.0" x2="-293.0" y2="774.0" stroke="#c0392b" stroke-width="3" />
-<line x1="-315.0" y1="796.0" x2="-315.0" y2="752.0" stroke="#c0392b" stroke-width="3" />
-<text x="-240.0" y="788.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">сверлить по месту</text>
-<circle cx="635.0" cy="774.0" r="18" fill="#222" stroke="#222" stroke-width="2"/>
-<circle cx="635.0" cy="774.0" r="32" fill="none" stroke="#222" stroke-width="3"/>
-<text x="710.0" y="788.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">Ø5,5 с зенковкой (к бетону)</text>
-<text x="-360.0" y="-740.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="start" fill="#111" font-weight="bold">П5 — стойка антресоли, 3 шт.</text><g id="stamp" font-family="Arial, sans-serif"><rect x="-380.0" y="874.0" width="2150.0" height="181.0" fill="white"/><rect x="-371.0" y="904.0" width="2132.0" height="142.0" fill="#f4f7fb" stroke="#1f4e8c" stroke-width="5.2"/><text x="-350.0" y="961.0" font-size="39.0" font-weight="bold" fill="#1f3a5f">Лист 3.7. П5 — стойка антресоли</text><text x="-350.0" y="1008.4" font-size="32.0" fill="#444">М 1:15 · Шкаф-купе 2600 × 2460 × 450 · ред. 3 от 11.12.2026 · раздел 3.2 документации</text></g></svg>
+<text x="-360.0" y="330.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">Без отверстий. Нижний торец (без кромки) стоит на П4 над стойкой П3.</text>
+<text x="-360.0" y="396.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">Крепление — уголки 50×50:</text>
+<text x="-360.0" y="462.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">2 к П4 (у передней и задней кромки) и 1 к задней стене на ≈ 2200 (раздел</text>
+<text x="-360.0" y="528.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">7.5, шаг 7).</text>
+<text x="-360.0" y="594.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">На чертеже деталь повёрнута: длина 474 — это высота стойки, кромка 0,4 — на</text>
+<text x="-360.0" y="660.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="52" text-anchor="start" fill="#111" font-weight="normal">верхнем торце (слева).</text>
+<line x1="-360.0" y1="766.0" x2="-270.0" y2="766.0" stroke="#c0392b" stroke-width="16" />
+<text x="-240.0" y="780.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">кромка 2 мм</text>
+<line x1="590.0" y1="766.0" x2="680.0" y2="766.0" stroke="#1f78b4" stroke-width="8" />
+<text x="710.0" y="780.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">кромка 0,4 мм</text>
+<circle cx="-315.0" cy="836.0" r="14" fill="#222" stroke="#222" stroke-width="2"/>
+<text x="-240.0" y="850.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">сквозное Ø5</text>
+<circle cx="635.0" cy="836.0" r="14" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="710.0" y="850.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">глухое Ø5 × 8 на этой пласти</text>
+<circle cx="-315.0" cy="906.0" r="16" fill="none" stroke="#c0392b" stroke-width="5"/>
+<line x1="-337.0" y1="906.0" x2="-293.0" y2="906.0" stroke="#c0392b" stroke-width="3" />
+<line x1="-315.0" y1="928.0" x2="-315.0" y2="884.0" stroke="#c0392b" stroke-width="3" />
+<text x="-240.0" y="920.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">сверлить по месту</text>
+<circle cx="635.0" cy="906.0" r="18" fill="#222" stroke="#222" stroke-width="2"/>
+<circle cx="635.0" cy="906.0" r="32" fill="none" stroke="#222" stroke-width="3"/>
+<text x="710.0" y="920.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="40" text-anchor="start" fill="#111" font-weight="normal">Ø5,5 с зенковкой (к бетону)</text>
+<text x="-360.0" y="-740.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="start" fill="#111" font-weight="bold">П5 — стойка антресоли, 3 шт.</text><g id="stamp" font-family="Arial, sans-serif"><rect x="-380.0" y="1006.0" width="2150.0" height="181.0" fill="white"/><rect x="-371.0" y="1036.0" width="2132.0" height="142.0" fill="#f4f7fb" stroke="#1f4e8c" stroke-width="5.2"/><text x="-350.0" y="1093.0" font-size="39.0" font-weight="bold" fill="#1f3a5f">Лист 3.7. П5 — стойка антресоли</text><text x="-350.0" y="1140.4" font-size="32.0" fill="#444">М 1:15 · Шкаф-купе 2600 × 2460 × 450 · ред. 4 от 11.12.2026 · раздел 3.2 документации</text></g></svg>

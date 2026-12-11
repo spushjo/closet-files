@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1530" height="597" viewBox="-250 -1960 5100 1990.3"><defs><pattern id="hatch" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="30" stroke="#999" stroke-width="3"/></pattern><pattern id="hatchs" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#999" stroke-width="1"/></pattern><pattern id="waste" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="40" stroke="#d9a3a3" stroke-width="3"/></pattern></defs><rect x="-250" y="-1960" width="5100" height="1580" fill="white"/><rect x="-100.0" y="-1820.0" width="2800.0" height="70.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<rect x="-100.0" y="-1750.0" width="100.0" height="450.0" fill="url(#hatch)" stroke="#555" stroke-width="2" />
+<line x1="0.0" y1="-1300.0" x2="2700.0" y2="-1300.0" stroke="#777" stroke-width="4" stroke-dasharray="24 14"/>
+<text x="700.0" y="-1225.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="middle" fill="#777" font-weight="normal">линия фасада</text>
+<text x="700.0" y="-500.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="70" text-anchor="middle" fill="#777" font-weight="normal">коридор 1050</text>
+<rect x="16.0" y="-1740.0" width="2568.0" height="340.0" fill="#eef2f6" stroke="#8aa0b4" stroke-width="4" stroke-dasharray="18 10"/>
+<text x="1097.0" y="-1590.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="middle" fill="#4a6278" font-weight="normal">П4 на 1960</text>
+<text x="1097.0" y="-1460.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="64" text-anchor="middle" fill="#4a6278" font-weight="normal">уже стоит</text>
+<rect x="0.0" y="-1700.0" width="16.0" height="300.0" fill="#d8d2c4" stroke="#333" stroke-width="3" />
+<rect x="726.0" y="-1740.0" width="16.0" height="340.0" fill="#d8d2c4" stroke="#333" stroke-width="3" />
+<rect x="1452.0" y="-1740.0" width="16.0" height="340.0" fill="#d8d2c4" stroke="#333" stroke-width="3" />
+<rect x="2018.0" y="-1740.0" width="16.0" height="340.0" fill="#d8d2c4" stroke="#333" stroke-width="3" />
+<text x="8.0" y="-1860.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" text-anchor="middle" fill="#111" font-weight="normal">П2</text>
+<text x="1460.0" y="-1860.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" text-anchor="middle" fill="#111" font-weight="normal">П3</text>
+<rect x="2534.0" y="-1625.0" width="50.0" height="50.0" fill="#888" stroke="#222" stroke-width="3" />
+<line x1="2559.0" y1="-1625.0" x2="2500.0" y2="-1845.0" stroke="#555" stroke-width="2" />
+<text x="2480.0" y="-1850.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" text-anchor="end" fill="#111" font-weight="normal">уголок на потолке (шаг 2)</text>
+<rect x="2584.0" y="-1750.0" width="16.0" height="450.0" fill="#2c7a2c" stroke="#2c7a2c" stroke-width="3" />
+<text x="2730.0" y="-1780.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" text-anchor="start" fill="#2c7a2c" font-weight="normal">П1 на месте</text>
+<rect x="2150.0" y="-1050.0" width="450.0" height="16.0" fill="#b9bec4" stroke="#555" stroke-width="3" />
+<rect x="2584.0" y="-1000.0" width="16.0" height="450.0" fill="#b9bec4" stroke="#555" stroke-width="3" />
+<path d="M 2250 -1010 Q 2330 -650 2560 -620" fill="none" stroke="#1f4e8c" stroke-width="6" stroke-dasharray="20 12"/>
+<line x1="2680.0" y1="-990.0" x2="2680.0" y2="-1270.0" stroke="#1f4e8c" stroke-width="8" />
+<path d="M 2645 -1230 L 2680 -1280 L 2715 -1230" fill="none" stroke="#1f4e8c" stroke-width="8" />
+<circle cx="2060.0" cy="-1042.0" r="50" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
+<text x="2060.0" y="-1021.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="62" text-anchor="middle" fill="#fff" font-weight="bold">1</text>
+<circle cx="2380.0" cy="-590.0" r="50" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
+<text x="2380.0" y="-569.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="62" text-anchor="middle" fill="#fff" font-weight="bold">2</text>
+<circle cx="2790.0" cy="-1130.0" r="50" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
+<text x="2790.0" y="-1109.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="62" text-anchor="middle" fill="#fff" font-weight="bold">3</text>
+<circle cx="2330.0" cy="-1520.0" r="70" fill="none" stroke="#c0392b" stroke-width="8"/>
+<line x1="2280.0" y1="-1470.0" x2="2380.0" y2="-1570.0" stroke="#c0392b" stroke-width="8" />
+<text x="3100.0" y="-1620.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#111" font-weight="normal">1 — поднять П1 в коридоре</text>
+<text x="3100.0" y="-1515.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#111" font-weight="normal">     пластью к фасаду (рис. 7.3)</text>
+<text x="3100.0" y="-1410.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#111" font-weight="normal">2 — развернуть на 90°</text>
+<text x="3100.0" y="-1305.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#111" font-weight="normal">     в коридоре перед проёмом</text>
+<text x="3100.0" y="-1200.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#111" font-weight="normal">3 — задвинуть спереди вдоль</text>
+<text x="3100.0" y="-1095.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#111" font-weight="normal">     торца П4 и потолочного</text>
+<text x="3100.0" y="-990.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#111" font-weight="normal">     уголка до задней стены</text>
+<text x="3100.0" y="-885.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#111" font-weight="normal"></text>
+<text x="3100.0" y="-780.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#c0392b" font-weight="normal">Разворачивать внутри ниши</text>
+<text x="3100.0" y="-675.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#c0392b" font-weight="normal">нельзя: П1 шириной 450</text>
+<text x="3100.0" y="-570.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#c0392b" font-weight="normal">на всю высоту упрётся в П4</text>
+<text x="3100.0" y="-465.0" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="72" text-anchor="start" fill="#c0392b" font-weight="normal">(круг с крестом)</text><g id="stamp" font-family="Arial, sans-serif"><rect x="-250.0" y="-380.0" width="5100.0" height="410.3" fill="white"/><rect x="-229.6" y="-312.0" width="5059.2" height="321.9" fill="#f4f7fb" stroke="#1f4e8c" stroke-width="11.9"/><text x="-182.0" y="-182.8" font-size="88.4" font-weight="bold" fill="#1f3a5f">Рис. 7.3а. Шаг 8. Заводка боковины П1 в проём, вид сверху</text><text x="-182.0" y="-75.4" font-size="72.5" fill="#444">без масштаба · Шкаф-купе 2600 × 2460 × 450 · ред. 4 от 11.12.2026 · раздел 7.5 документации</text></g></svg>

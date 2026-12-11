@@ -67,6 +67,12 @@
 <polygon points="2072.3,-2008.1 2202.5,-2117.4 2202.5,-2591.4 2072.3,-2482.1" fill="#bfbaaf" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="2056.3,-2482.1 2072.3,-2482.1 2202.5,-2591.4 2186.5,-2591.4" fill="#f9f2e4" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="2056.3,-2008.1 2072.3,-2008.1 2072.3,-2482.1 2056.3,-2482.1" fill="#e9e3d6" fill-opacity="1.0" stroke="#555" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="2089.8,-319.8 2105.1,-332.6 2105.1,-367.6 2089.8,-354.8" fill="#687179" fill-opacity="1.0" stroke="#1f1f1f" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="2085.8,-354.8 2089.8,-354.8 2105.1,-367.6 2101.1,-367.6" fill="#87939e" fill-opacity="1.0" stroke="#1f1f1f" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="2085.8,-319.8 2089.8,-319.8 2089.8,-354.8 2085.8,-354.8" fill="#7f8a94" fill-opacity="1.0" stroke="#1f1f1f" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="2631.8,-319.8 2647.1,-332.6 2647.1,-367.6 2631.8,-354.8" fill="#687179" fill-opacity="1.0" stroke="#1f1f1f" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="2627.8,-354.8 2631.8,-354.8 2647.1,-367.6 2643.1,-367.6" fill="#87939e" fill-opacity="1.0" stroke="#1f1f1f" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="2627.8,-319.8 2631.8,-319.8 2631.8,-354.8 2627.8,-354.8" fill="#7f8a94" fill-opacity="1.0" stroke="#1f1f1f" stroke-width="3" stroke-linejoin="round"/>
 <polygon points="2621.3,-345.1 2751.5,-454.4 2751.5,-470.4 2621.3,-361.1" fill="#c6852f" fill-opacity="1.0" stroke="#1f1f1f" stroke-width="3" stroke-linejoin="round"/>
 <polygon points="2073.3,-361.1 2621.3,-361.1 2751.5,-470.4 2203.5,-470.4" fill="#ffae3e" fill-opacity="1.0" stroke="#1f1f1f" stroke-width="3" stroke-linejoin="round"/>
 <polygon points="2073.3,-345.1 2621.3,-345.1 2621.3,-361.1 2073.3,-361.1" fill="#f2a33a" fill-opacity="1.0" stroke="#1f1f1f" stroke-width="3" stroke-linejoin="round"/>
@@ -96,4 +102,8 @@
 <line x1="1080.3" y1="-345.1" x2="840.3" y2="74.9" stroke="#333" stroke-width="3"/>
 <circle cx="1080.3" cy="-345.1" r="9" fill="#333"/>
 <circle cx="794.3" cy="74.9" r="46" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
-<text x="794.3" y="95.9" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#fff">4</text><g id="stamp" font-family="Arial, sans-serif"><rect x="-476.3" y="295.0" width="3748.7" height="483.8" fill="white"/><rect x="-457.2" y="358.5" width="3710.6" height="401.2" fill="#f4f7fb" stroke="#1f4e8c" stroke-width="11.1"/><text x="-412.8" y="479.3" font-size="82.6" font-weight="bold" fill="#1f3a5f">Рис. 7.8. Шаг 10. Полки</text><text x="-412.8" y="579.6" font-size="67.7" fill="#444">без масштаба · Шкаф-купе 2600 × 2460 × 450 · ред. 3 от 11.12.2026 · раздел 7.5</text><text x="-412.8" y="680.0" font-size="67.7" fill="#444">документации</text></g></svg>
+<text x="794.3" y="95.9" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#fff">4</text>
+<line x1="2093.5" y1="-341.2" x2="2393.5" y2="78.8" stroke="#333" stroke-width="3"/>
+<circle cx="2093.5" cy="-341.2" r="9" fill="#333"/>
+<circle cx="2439.5" cy="78.8" r="46" fill="#1f4e8c" stroke="#fff" stroke-width="4"/>
+<text x="2439.5" y="99.8" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif" font-size="60" font-weight="bold" text-anchor="middle" fill="#fff">5</text><g id="stamp" font-family="Arial, sans-serif"><rect x="-476.3" y="295.0" width="3748.7" height="483.8" fill="white"/><rect x="-457.2" y="358.5" width="3710.6" height="401.2" fill="#f4f7fb" stroke="#1f4e8c" stroke-width="11.1"/><text x="-412.8" y="479.3" font-size="82.6" font-weight="bold" fill="#1f3a5f">Рис. 7.8. Шаг 10. Полки</text><text x="-412.8" y="579.6" font-size="67.7" fill="#444">без масштаба · Шкаф-купе 2600 × 2460 × 450 · ред. 4 от 11.12.2026 · раздел 7.5</text><text x="-412.8" y="680.0" font-size="67.7" fill="#444">документации</text></g></svg>
